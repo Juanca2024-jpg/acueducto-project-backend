@@ -1,0 +1,14 @@
+# Imagen base ligera
+FROM node:22-alpine
+
+# Instalar herramientas necesarias
+RUN apk add --no-cache git curl bash postgresql-client
+
+# Directorio correcto
+WORKDIR /workspace/app/backend
+
+# Exponer el puerto
+EXPOSE 8001
+
+# Iniciar app
+CMD ["npm", "run", "start:dev"]

@@ -1,0 +1,16 @@
+{
+  "out": "docs",
+  "theme": "default",
+  "readme": "README.md",
+  "excludePrivate": true,
+  "excludeProtected": true,
+  "exclude": ["src/**/*.swagger.ts","src/**/*.test.ts","src/**/*.spec.ts","src/**/__tests__/**","src/**/__mocks__/**"],
+  "entryPoints": ["src"],
+  "entryPointStrategy": "expand",
+  "name": "Backend",
+  "includeVersion": true,
+  "hideGenerator": true,
+  "excludeInternal": true,
+
+  "tsconfig": "tsconfig.json"           
+}
